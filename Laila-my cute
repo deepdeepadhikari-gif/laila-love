@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Love Story</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="slides.html">Love Slides</a>
+        <a href="fun.html">Fun Page</a>
+        <a href="promise.html">Promise Page</a>
+    </nav>
+    <div class="container">
+        <h1>Welcome to Our Little World, Laila</h1>
+        <p id="romantic-text">You make my heart skip a beat every single day.</p>
+        <p>We've been together for just 1 month, and it's been the best adventure.</p>
+        <div id="easter-egg" style="display: none;">I love you, Laila ❤️</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Slides</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="slides.html">Love Slides</a>
+        <a href="fun.html">Fun Page</a>
+        <a href="promise.html">Promise Page</a>
+    </nav>
+    <div class="container">
+        <h1>Our Love Slides</h1>
+        <div class="slide">
+            <p>Slide 1: Laila, you're my favorite distraction from the chaos of life.</p>
+        </div>
+        <div class="slide">
+            <p>Slide 2: This is not obsession, this is vibes – and you're all the vibes I need.</p>
+        </div>
+        <div class="slide">
+            <p>Slide 3: In just 1 month, you've turned my world upside down in the best way.</p>
+        </div>
+        <div class="slide">
+            <p>Slide 4: Every moment with you feels like a soft, sweet dream.</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fun Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="slides.html">Love Slides</a>
+        <a href="fun.html">Fun Page</a>
+        <a href="promise.html">Promise Page</a>
+    </nav>
+    <div class="container">
+        <h1>Fun with You, Laila</h1>
+        <p>Remember that time we laughed until our sides hurt? That's us in a nutshell.</p>
+        <p>This is not obsession, this is vibes – let's keep the fun going!</p>
+        <p>You're my favorite distraction, and I wouldn't have it any other way.</p>
+        <p>1 month in, and I'm already addicted to your smile.</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promise Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="slides.html">Love Slides</a>
+        <a href="fun.html">Fun Page</a>
+        <a href="promise.html">Promise Page</a>
+    </nav>
+    <div class="container">
+        <h1>My Promises to You, Laila</h1>
+        <p>I promise to always make you laugh, even on the toughest days.</p>
+        <p>This is not obsession, this is vibes – I'll keep the good vibes flowing forever.</p>
+        <p>You're my favorite distraction, and I'll cherish every moment.</p>
+        <p>After 1 month, I promise to love you more with each passing day.</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>>
+/* Global Styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #000;
+    color: #fff;
+    overflow-x: hidden;
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23ff69b4' d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/%3E%3C/svg%3E") 12 12, auto;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 10px;
+    text-align: center;
+    z-index: 10;
+}
+
+nav a {
+    color: #ff69b4;
+    margin: 0 15px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+.container {
+    padding: 100px 20px 20px;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    color: #ff69b4;
+}
+
+p {
+    font-size: 1.2em;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.slide {
+    margin-bottom: 20px;
+    opacity: 0;
+    animation: fadeIn 1s ease-in-out forwards;
+}
+
+.slide:nth-child(1) { animation-delay: 0s; }
+.slide:nth-child(2) { animation-delay: 1s; }
+.slide:nth-child(3) { animation-delay: 2s; }
+.slide:nth-child(4) { animation-delay: 3s; }
+
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+
+/* Starry Background */
+.stars {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.star {
+    position: absolute;
+    background-color: #fff;
+    border-radius: 50%;
+    animation: twinkle 2s infinite;
+}
+
+.star:nth-child(odd) {
+    animation-delay: 1s;
+}
+
+@keyframes twinkle {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 1; }
+}
+
+/* Floating Hearts */
+.heart {
+    position: absolute;
+    color: #ff69b4;
+    font-size: 2em;
+    pointer-events: none;
+    animation: float 2s ease-out forwards;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-100px); opacity: 0; }
+}
+
+/* Easter Egg */
+#easter-egg {
+    font-size: 1.5em;
+    color: #ff69b4;
+    margin-top: 20px;
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2em;
+    }
+    p {
+        font-size: 1em;
+    }
+    nav a {
+        margin: 0 10px;
+    }
+}
+// Auto-changing romantic text on Home page
+if (document.getElementById('romantic-text')) {
+    const texts = [
+        "You make my heart skip a beat every single day.",
+        "This is not obsession, this is vibes – and you're all the vibes I need.",
+        "You're my favorite distraction from the chaos of life.",
+        "In just 1 month, you've turned my world upside down in the best way."
+    ];
+    let index = 0;
+    const textElement = document.getElementById('romantic-text');
+    setInterval(() => {
+        index = (index + 1) % texts.length;
+        textElement.style.opacity = 0;
+        setTimeout(() => {
+            textElement.textContent = texts[index];
+            textElement.style.opacity = 1;
+        }, 500);
+    }, 4000);
+}
+
+// Animated starry background
+function createStars() {
+    const starsContainer = document.createElement('div');
+    starsContainer.className = 'stars';
+    document.body.appendChild(starsContainer);
+    for (let i = 0; i < 100; i++) {
+        const star = document.createElement('div');
+        star.className = 'star';
+        star.style.left = Math.random() * 100 + '%';
+        star.style.top = Math.random() * 100 + '%';
+        star.style.width = Math.random() * 3 + 1 + 'px';
+        star.style.height = star.style.width;
+        starsContainer.appendChild(star);
+    }
+}
+createStars();
+
+// Floating hearts on click
+document.addEventListener('click', (e) => {
+    const heart = document.createElement('div');
+    heart.className = 'heart';
+    heart.textContent = '❤️';
+    heart.style.left = e.clientX + 'px';
+    heart.style.top = e.clientY + 'px';
+    document.body.appendChild(heart);
+    setTimeout(() => {
+        heart.remove();
+    }, 2000);
+});
+
+// Easter egg: Type "laila" to show hidden text
+let typed = '';
+document.addEventListener('keydown', (e) => {
+    typed += e.key.toLowerCase();
+    if (typed.includes('laila')) {
+        const egg = document.getElementById('easter-egg');
+        if (egg) {
+            egg.style.display = 'block';
+        }
+        typed = '';
+    }
+});
